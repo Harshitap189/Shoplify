@@ -1,0 +1,15 @@
+<div class="card col-lg-6 mx-auto   text-dark border-0">
+  <div class="card-title">
+    <p style="color: green"><%= notice %></p>
+  </div>
+  <div class="card-body">
+    <%= render @product %>
+  
+    <div>
+      <%= link_to "Edit this product", edit_product_path(@product) %> |
+      <%= link_to "Back to products", products_path %>
+
+      <%= button_to "Destroy this product", @product, data:{turbo_method: :delete},class:"btn btn-danger mt-2" %>
+    </div>
+  </div>
+</div>

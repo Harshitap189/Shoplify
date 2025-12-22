@@ -1,0 +1,16 @@
+<div class="card col-lg-6 mx-auto ">
+  <div class="card-title">
+    <% content_for :title, "New product" %>
+    <h1>New product</h1>
+  </div>
+  <div class="card-body">
+
+    <%= render "form", product: @product %>
+
+    <br>
+
+    <div>
+      <%= link_to "Back to products", products_path %>
+    </div>
+  </div>
+</div>
