@@ -13,8 +13,6 @@
       <li class="nav-item">
         <%= link_to "Products",products_path ,class:"btn btn-light text-info nav-link"%>
       </li>
-     <li class="nav-item">
-     </li>
     </ul>
   <div class="p-2 bd-highlight nav-link">
     <% if user_signed_in? %>        
@@ -37,7 +35,7 @@
   <div class="p-2 bd-highlight nav-item">
      <%= form_tag "/products",class:"d-flex",method:"GET" do %>
        <%=text_field_tag :search_by_name,params[:search_by_name],placeholder:"search",class:"form-control nav-link"%>
-       <%= submit_tag "search",class:"btn btn-outline-info btn-sm text-info rounded nav-link"%>
+       <%= submit_tag "search",class:"btn btn-outline-info btn-sm text-dark rounded nav-link"%>
      <% end %>
   </div>
 

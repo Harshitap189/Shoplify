@@ -1,23 +1,35 @@
-<div class="card bg-dark text-white">
+<div class="text-center card border-0 ">
+  <h2 class="text-dark">About</h2>
+  <h5 class="text-dark">Our Exclusive Design &</h5>
+  <h5 class="text-dark">collections</h5>
+</div>
+<div class="card bg-dark text-white text-center">
     <%= image_tag "https://static.vecteezy.com/system/resources/thumbnails/028/252/048/small/men-s-t-shirt-realistic-mockup-in-different-colors-ai-generated-photo.jpg"%>
   <div class="card-img-overlay">
-    <h1 class="card-title text-info mt-5">      
+    <h2 class="card-title text-info mt-5">      
       <svg xmlns="http://www.w3.org/2000/svg" height="55px" viewBox="0 -960 960 960" width="55px" fill="#55c2f5ff"><path d="m240-522-40 22q-14 8-30 4t-24-18L66-654q-8-14-4-30t18-24l230-132h70q9 0 14.5 5.5T400-820v20q0 33 23.5 56.5T480-720q33 0 56.5-23.5T560-800v-20q0-9 5.5-14.5T580-840h70l230 132q14 8 18 24t-4 30l-80 140q-8 14-23.5 17.5T760-501l-40-20v361q0 17-11.5 28.5T680-120H280q-17 0-28.5-11.5T240-160v-362Zm80-134v456h320v-456l124 68 42-70-172-100q-15 51-56.5 84.5T480-640q-56 0-97.5-33.5T326-758L154-658l42 70 124-68Zm160 177Z"/></svg>
 
-      NEW COLLECTION</h1>
-    <h2 class="card-text mt-5">
+      NEW COLLECTION</h2>
+    <h4 class="card-text mt-3">
         Find the outfits that feel effortless,confident and true to who you are.your style story starts here.
-    </h2>
-    <h4 class="card-text text-white mt-5">
+    </h4>
+    <h6 class="card-text text-white mt-5">
       <svg xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="50px" fill="#e5eaf0ff"><path d="m240-522-40 22q-14 8-30 4t-24-18L66-654q-8-14-4-30t18-24l230-132h70q9 0 14.5 5.5T400-820v20q0 33 23.5 56.5T480-720q33 0 56.5-23.5T560-800v-20q0-9 5.5-14.5T580-840h70l230 132q14 8 18 24t-4 30l-80 140q-8 14-23.5 17.5T760-501l-40-20v361q0 17-11.5 28.5T680-120H280q-17 0-28.5-11.5T240-160v-362Zm80-134v456h320v-456l124 68 42-70-172-100q-15 51-56.5 84.5T480-640q-56 0-97.5-33.5T326-758L154-658l42 70 124-68Zm160 177Z"/></svg>
        A curated selection that captures the essence of that season-clean lines,elevated textures,and
         understated elagance.Designed for those who move  with style, every piece speaks  of quite confidence and refined taste.
-    </h4>
+    </h6>
+    <%= link_to "Products", products_path,class:"btn btn-dark mt-5"%>
   </div>
 </div>
-<div class="row row-cols-1 row-cols-md-2 g-4 bg-white">
+<div class="card bg-light text-center border-0">
+  <h3 class="text-dark">At the heart of </h3>
+  <h3 class="text-info">everything, we set out to </h3>
+  <h3 class="text-dark">offer the best quality.</h3>
+  <h2 class="text-dark mt-2"> 30% OFF... </h2>
+</div>
+<div class="row row-cols-1 row-cols-md-2 g-4 bg-white  ">
   <div class="col">
-    <div class="card ">
+    <div class="card border-0">
       <%= image_tag "https://image.made-in-china.com/318f0j00UatGRBZgRcoL/t-shirt-20-mp4.webp",width:"400"%>
       <div class="card-body">
         <h5 class="card-title text-bold">Best T-Site</h5>
@@ -25,8 +37,8 @@
       </div>
     </div>
   </div>
-  <div class="col">
-    <div class="card ">
+  <div class="col ">
+    <div class="card border-0  ">
       <%= image_tag "https://www.shutterstock.com/image-photo/realistic-tshirt-mockup-blank-black-260nw-2346837467.jpg",width:"500"%>
       <div class="card-body">
         <h5 class="card-title text-bold">This Weeks t-shirt with lorem print</h5>
@@ -34,4 +46,15 @@
       </div>
     </div>
   </div>
+</div>
+<div class="card bg-light">
+  <div class="card-body text-center">
+    <h3 class="card-title  text-danger">Slick.Modern.</h3>
+    <h3 class=" text-danger">Awesome</h3>
+    <h6 class="card-text ">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</h6>
+    <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+      <%= link_to "Home",root_path,class:"btn btn-outline-dark btn-sm"%>
+
+  </div>
+  <%= image_tag "https://burst.shopifycdn.com/photos/tshirts.jpg?width=1000&format=pjpg&exif=0&iptc=0"%>
 </div>
