@@ -1,15 +1,13 @@
-    <div id="<%= dom_id product %>" class="col">
-       <p class="">
-        <%=image_tag (product.image) if product.image.attached? %>
-        </p>
-      <div class="row">
-        <p class="col">
-          <%= product.name %>
-        </p>
+<div id="<%= dom_id product %>" class="col">
+  <%= image_tag(product.image,style:"width:100px; height:auto")%>
+  <div class="row">
+    <p class="col">
+      <%= product.name %>
+    </p>
 
-        <p class="col">
-          $<%= product.price %>
-        </p>
-      </div>
-    </div>
+    <p class="col">
+      $<%= product.price %>
+    </p>
+  </div>
+</div>
   

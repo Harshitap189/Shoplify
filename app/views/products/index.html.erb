@@ -1,13 +1,14 @@
-<div class="card container  ">
-  <div class="card-title">
+<div class="card container border-0 col-lg-12 mx-auto  ">
+  <div class="card-title bg-dark rounded">
     <% content_for :title, "Products" %>
-    <h1 class="text-dark">Products</h1>
+    <h3 class=" text-center text-info mb-2 fw-bold text-decoration-underline " >Fashion Collection</h3>
+    <p class="text-center text-white fw-bold">Find the outfits that feel effortless,confident and true to who you are.your style story starts here.</p>
   </div>
   <div class="card-body ">
-    <div id="products" class="row">
+    <div id="products" class="row row-cols-3">
       <% @products.each do |product| %>
       
-        <div class="col-6 col-md-4">
+        <div class="col">
           <%= render product %>
           <p>
             <%= link_to "Show this product", product ,class:""%>
